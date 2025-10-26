@@ -1,0 +1,119 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #004aad;
+  padding: 15px 40px;
+  color: white;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid white;
+}
+
+/* Forum Section */
+.forum-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.forum-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.thread-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.thread-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #fdfdfd;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.thread-title {
+  margin: 0;
+  color: #004aad;
+}
+
+.thread-meta {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.thread-snippet {
+  margin: 10px 0 15px;
+  color: #333;
+}
+
+.btn-reply {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-reply:hover {
+  background-color: #003a8a;
+}
+
+/* Form */
+.new-thread {
+  margin-top: 40px;
+  border-top: 2px solid #eee;
+  padding-top: 30px;
+}
+
+.new-thread h2 {
+  margin-bottom: 15px;
+  color: #004aad;
+}
+
+.new-thread input,
+.new-thread textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+.new-thread button {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.new-thread button:hover {
+  background-color: #003a8a;
+}

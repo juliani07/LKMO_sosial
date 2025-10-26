@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forum Diskusi | SAtuFORum</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">SAtuFORum</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="forum.html" class="active">Forum</a></li>
+      <li><a href="#">Tentang</a></li>
+      <li><a href="#">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- Forum Section -->
+  <section class="forum-container">
+    <h1>Forum Diskusi</h1>
+    
+    <!-- Daftar Thread -->
+    <div class="thread-list">
+      <div class="thread-card">
+        <h2 class="thread-title">Bagaimana cara meningkatkan literasi digital?</h2>
+        <p class="thread-meta">oleh <strong>@anindya</strong> • 24 Okt 2025</p>
+        <p class="thread-snippet">Menurut kalian, strategi apa yang paling efektif buat mendorong literasi digital di kalangan pelajar?</p>
+        <button class="btn-reply">Lihat Diskusi</button>
+      </div>
+
+      <div class="thread-card">
+        <h2 class="thread-title">Dampak media sosial terhadap remaja</h2>
+        <p class="thread-meta">oleh <strong>@raka</strong> • 23 Okt 2025</p>
+        <p class="thread-snippet">Apakah media sosial lebih banyak pengaruh negatifnya dibanding positifnya?</p>
+        <button class="btn-reply">Lihat Diskusi</button>
+      </div>
+    </div>
+
+    <!-- Form Tambah Thread -->
+    <div class="new-thread">
+      <h2>Buat Diskusi Baru</h2>
+      <form>
+        <input type="text" placeholder="Judul Diskusi" required>
+        <textarea placeholder="Tulis isi diskusi..." rows="5" required></textarea>
+        <button type="submit">Posting</button>
+      </form>
+    </div>
+  </section>
+</body>
+</html>
